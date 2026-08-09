@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:1 tvg-name="Tom_1" tvg-logo="https://od.lk/d/MV8zNjQ2ODc2MTVfRTBIbW8/artworks-L5LrSVF5rmUiHeGM-5i6FUg-t500x500.jpg" group-title="movie",Tom_1
+https://od.lk/s/MV8zNjQ1Mjg3NjBfb3J1ZkU/%D8%AA%D9%88%D9%85%20%D8%B3%D9%88%D9%8A%D8%B1%20-%20%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9%201%20%D9%85%D8%AF%D8%A8%D9%84%D8%AC%D8%A9.mp4
+#EXTINF:1 tvg-name="Tom_2" tvg-logo="https://od.lk/d/MV8zNjQ5MDQxNjZfVmlwOVQ/Poster_Tom_Sawyer.jpg" group-title="movie",Tom_2
+https://od.lk/s/MV8zNjQ1Mjg3NjBfb3J1ZkU/%D8%AA%D9%88%D9%85%20%D8%B3%D9%88%D9%8A%D8%B1%20-%20%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9%201%20
+#EXTINF:1 tvg-name="Tom_3" tvg-logo="https://od.lk/d/MV8zNjQ2ODc2MTVfRTBIbW8/artworks-L5LrSVF5rmUiHeGM-5i6FUg-t500x500.jpg" group-title="movie",Tom_3
+https://od.lk/s/MV8zNjQ1Mjg3NjBfb3J1ZkU/%D8%AA%D9%88%D9%85%20%D8%B3%D9%88%D9%8A%D8%B1%20-%20%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9%201%20
+#EXTINF:1 tvg-name="Tf1" tvg-logo="" group-title="live",Tf1
+http://4kpro2.com:80/WSET2024/SADF5566/13817
+#EXTINF:1 tvg-name="France_2" tvg-logo="" group-title="live",France_2
+http://4kpro2.com:80/WSET2024/SADF5566/1007
+#EXTINF:1 tvg-name="M6" tvg-logo="" group-title="live",M6
+http://4kpro2.com:80/WSET2024/SADF5566/1007
+#EXTINF:1 tvg-name="Arte" tvg-logo="" group-title="live",Arte
+http://4kpro2.com:80/WSET2024/SADF5566/1007
